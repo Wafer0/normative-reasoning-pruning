@@ -1,0 +1,1261 @@
+case,facts,case_outcome,final_reason,decision,concern,contested,flip_outcomes,on_path,against_outcome,nonessential_exists,nonessential_all
+k000,{f1},pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k000,{f1},pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k001,{f2},pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k001,{f2},pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k002,{f5},delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k003,{f6},delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k004,"{f1, f2}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k004,"{f1, f2}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k005,"{f1, f2}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k005,"{f1, f2}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k006,"{f1, f2}",pi,{q},"{f1, f2} -> p",p/p_prime,False,no valid flip,True,False,False,False
+k006,"{f1, f2}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k007,"{f1, f3}",pi,{q},{f1} -> p,p/p_prime,True,{},True,False,False,False
+k007,"{f1, f3}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k008,"{f1, f4}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k008,"{f1, f4}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k008,"{f1, f4}",pi,{q},{f4} -> r,r/r_prime,False,no valid flip,False,False,False,False
+k009,"{f1, f5}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k009,"{f1, f5}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k009,"{f1, f5}",pi,{q},{f5} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k010,"{f1, f5}",delta,{r_prime},{f1} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k010,"{f1, f5}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k010,"{f1, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k011,"{f1, f6}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k011,"{f1, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k011,"{f1, f6}",pi,{q},{f6} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k012,"{f1, f6}",delta,{r_prime},{f1} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k012,"{f1, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k012,"{f1, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k013,"{f2, f3}",pi,{q},{f2} -> p,p/p_prime,True,{},True,False,False,False
+k013,"{f2, f3}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k014,"{f2, f4}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k014,"{f2, f4}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k014,"{f2, f4}",pi,{q},{f4} -> r,r/r_prime,False,no valid flip,False,False,False,False
+k015,"{f2, f5}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k015,"{f2, f5}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k015,"{f2, f5}",pi,{q},{f5} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k016,"{f2, f5}",delta,{r_prime},{f2} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k016,"{f2, f5}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k016,"{f2, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k017,"{f2, f6}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k017,"{f2, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k017,"{f2, f6}",pi,{q},{f6} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k018,"{f2, f6}",delta,{r_prime},{f2} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k018,"{f2, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k018,"{f2, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k019,"{f3, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k019,"{f3, f5}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k019,"{f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k020,"{f3, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k020,"{f3, f5}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k020,"{f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k021,"{f3, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k021,"{f3, f5}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k021,"{f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k022,"{f3, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k022,"{f3, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k022,"{f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k023,"{f3, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k023,"{f3, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k023,"{f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k024,"{f3, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k024,"{f3, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k024,"{f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k025,"{f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k026,"{f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k027,"{f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k028,"{f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k029,"{f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k030,"{f1, f2, f3}",pi,{q},{f1} -> p,p/p_prime,True,{},True,False,False,False
+k030,"{f1, f2, f3}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k031,"{f1, f2, f3}",pi,{q},{f2} -> p,p/p_prime,True,{},True,False,False,False
+k031,"{f1, f2, f3}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k032,"{f1, f2, f3}",pi,{q},"{f1, f2} -> p",p/p_prime,True,{},True,False,False,False
+k032,"{f1, f2, f3}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k033,"{f1, f2, f4}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k033,"{f1, f2, f4}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k033,"{f1, f2, f4}",pi,{q},{f4} -> r,r/r_prime,False,no valid flip,False,False,False,False
+k034,"{f1, f2, f4}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k034,"{f1, f2, f4}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k034,"{f1, f2, f4}",pi,{q},{f4} -> r,r/r_prime,False,no valid flip,False,False,False,False
+k035,"{f1, f2, f4}",pi,{q},"{f1, f2} -> p",p/p_prime,False,no valid flip,True,False,False,False
+k035,"{f1, f2, f4}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k035,"{f1, f2, f4}",pi,{q},{f4} -> r,r/r_prime,False,no valid flip,False,False,False,False
+k036,"{f1, f2, f5}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k036,"{f1, f2, f5}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k036,"{f1, f2, f5}",pi,{q},{f5} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k037,"{f1, f2, f5}",delta,{r_prime},{f1} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k037,"{f1, f2, f5}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k037,"{f1, f2, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k038,"{f1, f2, f5}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k038,"{f1, f2, f5}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k038,"{f1, f2, f5}",pi,{q},{f5} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k039,"{f1, f2, f5}",delta,{r_prime},{f2} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k039,"{f1, f2, f5}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k039,"{f1, f2, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k040,"{f1, f2, f5}",pi,{q},"{f1, f2} -> p",p/p_prime,False,no valid flip,True,False,False,False
+k040,"{f1, f2, f5}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k040,"{f1, f2, f5}",pi,{q},{f5} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k041,"{f1, f2, f5}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,False,no valid flip,False,True,False,False
+k041,"{f1, f2, f5}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k041,"{f1, f2, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k042,"{f1, f2, f6}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k042,"{f1, f2, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k042,"{f1, f2, f6}",pi,{q},{f6} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k043,"{f1, f2, f6}",delta,{r_prime},{f1} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k043,"{f1, f2, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k043,"{f1, f2, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k044,"{f1, f2, f6}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k044,"{f1, f2, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k044,"{f1, f2, f6}",pi,{q},{f6} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k045,"{f1, f2, f6}",delta,{r_prime},{f2} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k045,"{f1, f2, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k045,"{f1, f2, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k046,"{f1, f2, f6}",pi,{q},"{f1, f2} -> p",p/p_prime,False,no valid flip,True,False,False,False
+k046,"{f1, f2, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k046,"{f1, f2, f6}",pi,{q},{f6} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k047,"{f1, f2, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,False,no valid flip,False,True,False,False
+k047,"{f1, f2, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k047,"{f1, f2, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k048,"{f1, f3, f4}",pi,{q},{f1} -> p,p/p_prime,True,{},True,False,False,False
+k048,"{f1, f3, f4}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k048,"{f1, f3, f4}",pi,{q},{f4} -> r,r/r_prime,False,no valid flip,False,False,False,False
+k049,"{f1, f3, f5}",pi,{q},{f1} -> p,p/p_prime,True,{delta},True,False,False,False
+k049,"{f1, f3, f5}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k049,"{f1, f3, f5}",pi,{q},{f5} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k050,"{f1, f3, f5}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k050,"{f1, f3, f5}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k050,"{f1, f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k051,"{f1, f3, f5}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k051,"{f1, f3, f5}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k051,"{f1, f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k052,"{f1, f3, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k052,"{f1, f3, f5}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k052,"{f1, f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k053,"{f1, f3, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k053,"{f1, f3, f5}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k053,"{f1, f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k054,"{f1, f3, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k054,"{f1, f3, f5}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k054,"{f1, f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k055,"{f1, f3, f6}",pi,{q},{f1} -> p,p/p_prime,True,{delta},True,False,False,False
+k055,"{f1, f3, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k055,"{f1, f3, f6}",pi,{q},{f6} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k056,"{f1, f3, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k056,"{f1, f3, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k056,"{f1, f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k057,"{f1, f3, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k057,"{f1, f3, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k057,"{f1, f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k058,"{f1, f3, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k058,"{f1, f3, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k058,"{f1, f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k059,"{f1, f3, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k059,"{f1, f3, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k059,"{f1, f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k060,"{f1, f3, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k060,"{f1, f3, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k060,"{f1, f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k061,"{f1, f4, f5}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k061,"{f1, f4, f5}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k061,"{f1, f4, f5}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k062,"{f1, f4, f5}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k062,"{f1, f4, f5}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k062,"{f1, f4, f5}",pi,{q},{f5} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k063,"{f1, f4, f5}",delta,{r_prime},{f1} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k063,"{f1, f4, f5}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k063,"{f1, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k064,"{f1, f4, f6}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k064,"{f1, f4, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k064,"{f1, f4, f6}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k065,"{f1, f4, f6}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k065,"{f1, f4, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k065,"{f1, f4, f6}",pi,{q},{f6} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k066,"{f1, f4, f6}",delta,{r_prime},{f1} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k066,"{f1, f4, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k066,"{f1, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k067,"{f1, f5, f6}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k067,"{f1, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k067,"{f1, f5, f6}",pi,{q},{f5} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k068,"{f1, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k068,"{f1, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k068,"{f1, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k069,"{f1, f5, f6}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k069,"{f1, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k069,"{f1, f5, f6}",pi,{q},{f6} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k070,"{f1, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k070,"{f1, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k070,"{f1, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k071,"{f1, f5, f6}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k071,"{f1, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k071,"{f1, f5, f6}",pi,{q},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,False,True,False,False
+k072,"{f1, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k072,"{f1, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k072,"{f1, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k073,"{f2, f3, f4}",pi,{q},{f2} -> p,p/p_prime,True,{},True,False,False,False
+k073,"{f2, f3, f4}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k073,"{f2, f3, f4}",pi,{q},{f4} -> r,r/r_prime,False,no valid flip,False,False,False,False
+k074,"{f2, f3, f5}",pi,{q},{f2} -> p,p/p_prime,True,{delta},True,False,False,False
+k074,"{f2, f3, f5}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k074,"{f2, f3, f5}",pi,{q},{f5} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k075,"{f2, f3, f5}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k075,"{f2, f3, f5}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k075,"{f2, f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k076,"{f2, f3, f5}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k076,"{f2, f3, f5}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k076,"{f2, f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k077,"{f2, f3, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k077,"{f2, f3, f5}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k077,"{f2, f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k078,"{f2, f3, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k078,"{f2, f3, f5}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k078,"{f2, f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k079,"{f2, f3, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k079,"{f2, f3, f5}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k079,"{f2, f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k080,"{f2, f3, f6}",pi,{q},{f2} -> p,p/p_prime,True,{delta},True,False,False,False
+k080,"{f2, f3, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k080,"{f2, f3, f6}",pi,{q},{f6} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k081,"{f2, f3, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k081,"{f2, f3, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k081,"{f2, f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k082,"{f2, f3, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k082,"{f2, f3, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k082,"{f2, f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k083,"{f2, f3, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k083,"{f2, f3, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k083,"{f2, f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k084,"{f2, f3, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k084,"{f2, f3, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k084,"{f2, f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k085,"{f2, f3, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k085,"{f2, f3, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k085,"{f2, f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k086,"{f2, f4, f5}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k086,"{f2, f4, f5}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k086,"{f2, f4, f5}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k087,"{f2, f4, f5}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k087,"{f2, f4, f5}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k087,"{f2, f4, f5}",pi,{q},{f5} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k088,"{f2, f4, f5}",delta,{r_prime},{f2} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k088,"{f2, f4, f5}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k088,"{f2, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k089,"{f2, f4, f6}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k089,"{f2, f4, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k089,"{f2, f4, f6}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k090,"{f2, f4, f6}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k090,"{f2, f4, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k090,"{f2, f4, f6}",pi,{q},{f6} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k091,"{f2, f4, f6}",delta,{r_prime},{f2} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k091,"{f2, f4, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k091,"{f2, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k092,"{f2, f5, f6}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k092,"{f2, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k092,"{f2, f5, f6}",pi,{q},{f5} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k093,"{f2, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k093,"{f2, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k093,"{f2, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k094,"{f2, f5, f6}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k094,"{f2, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k094,"{f2, f5, f6}",pi,{q},{f6} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k095,"{f2, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k095,"{f2, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k095,"{f2, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k096,"{f2, f5, f6}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k096,"{f2, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k096,"{f2, f5, f6}",pi,{q},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,False,True,False,False
+k097,"{f2, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k097,"{f2, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k097,"{f2, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k098,"{f3, f4, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k098,"{f3, f4, f5}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k098,"{f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k099,"{f3, f4, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k099,"{f3, f4, f5}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k099,"{f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k100,"{f3, f4, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k100,"{f3, f4, f5}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k100,"{f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k101,"{f3, f4, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k101,"{f3, f4, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k101,"{f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k102,"{f3, f4, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k102,"{f3, f4, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k102,"{f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k103,"{f3, f4, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k103,"{f3, f4, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k103,"{f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k104,"{f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k104,"{f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k104,"{f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k105,"{f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k105,"{f3, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k105,"{f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k106,"{f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k106,"{f3, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k106,"{f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k107,"{f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k107,"{f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k107,"{f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k108,"{f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k108,"{f3, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k108,"{f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k109,"{f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k109,"{f3, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k109,"{f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k110,"{f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k110,"{f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k110,"{f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k111,"{f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k111,"{f3, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k111,"{f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k112,"{f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k112,"{f3, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k112,"{f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k113,"{f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k114,"{f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k115,"{f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{},True,False,False,False
+k116,"{f1, f2, f3, f4}",pi,{q},{f1} -> p,p/p_prime,True,{},True,False,False,False
+k116,"{f1, f2, f3, f4}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k116,"{f1, f2, f3, f4}",pi,{q},{f4} -> r,r/r_prime,False,no valid flip,False,False,False,False
+k117,"{f1, f2, f3, f4}",pi,{q},{f2} -> p,p/p_prime,True,{},True,False,False,False
+k117,"{f1, f2, f3, f4}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k117,"{f1, f2, f3, f4}",pi,{q},{f4} -> r,r/r_prime,False,no valid flip,False,False,False,False
+k118,"{f1, f2, f3, f4}",pi,{q},"{f1, f2} -> p",p/p_prime,True,{},True,False,False,False
+k118,"{f1, f2, f3, f4}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k118,"{f1, f2, f3, f4}",pi,{q},{f4} -> r,r/r_prime,False,no valid flip,False,False,False,False
+k119,"{f1, f2, f3, f5}",pi,{q},{f1} -> p,p/p_prime,True,{delta},True,False,False,False
+k119,"{f1, f2, f3, f5}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k119,"{f1, f2, f3, f5}",pi,{q},{f5} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k120,"{f1, f2, f3, f5}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k120,"{f1, f2, f3, f5}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k120,"{f1, f2, f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k121,"{f1, f2, f3, f5}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k121,"{f1, f2, f3, f5}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k121,"{f1, f2, f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k122,"{f1, f2, f3, f5}",pi,{q},{f2} -> p,p/p_prime,True,{delta},True,False,False,False
+k122,"{f1, f2, f3, f5}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k122,"{f1, f2, f3, f5}",pi,{q},{f5} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k123,"{f1, f2, f3, f5}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k123,"{f1, f2, f3, f5}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k123,"{f1, f2, f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k124,"{f1, f2, f3, f5}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k124,"{f1, f2, f3, f5}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k124,"{f1, f2, f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k125,"{f1, f2, f3, f5}",pi,{q},"{f1, f2} -> p",p/p_prime,True,{delta},True,False,False,False
+k125,"{f1, f2, f3, f5}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k125,"{f1, f2, f3, f5}",pi,{q},{f5} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k126,"{f1, f2, f3, f5}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,True,{delta},False,True,True,True
+k126,"{f1, f2, f3, f5}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k126,"{f1, f2, f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k127,"{f1, f2, f3, f5}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,True,{delta},False,True,True,True
+k127,"{f1, f2, f3, f5}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k127,"{f1, f2, f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k128,"{f1, f2, f3, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k128,"{f1, f2, f3, f5}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k128,"{f1, f2, f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k129,"{f1, f2, f3, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k129,"{f1, f2, f3, f5}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k129,"{f1, f2, f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k130,"{f1, f2, f3, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k130,"{f1, f2, f3, f5}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k130,"{f1, f2, f3, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k131,"{f1, f2, f3, f6}",pi,{q},{f1} -> p,p/p_prime,True,{delta},True,False,False,False
+k131,"{f1, f2, f3, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k131,"{f1, f2, f3, f6}",pi,{q},{f6} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k132,"{f1, f2, f3, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k132,"{f1, f2, f3, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k132,"{f1, f2, f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k133,"{f1, f2, f3, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k133,"{f1, f2, f3, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k133,"{f1, f2, f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k134,"{f1, f2, f3, f6}",pi,{q},{f2} -> p,p/p_prime,True,{delta},True,False,False,False
+k134,"{f1, f2, f3, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k134,"{f1, f2, f3, f6}",pi,{q},{f6} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k135,"{f1, f2, f3, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k135,"{f1, f2, f3, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k135,"{f1, f2, f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k136,"{f1, f2, f3, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k136,"{f1, f2, f3, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k136,"{f1, f2, f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k137,"{f1, f2, f3, f6}",pi,{q},"{f1, f2} -> p",p/p_prime,True,{delta},True,False,False,False
+k137,"{f1, f2, f3, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k137,"{f1, f2, f3, f6}",pi,{q},{f6} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k138,"{f1, f2, f3, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,True,{delta},False,True,True,True
+k138,"{f1, f2, f3, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k138,"{f1, f2, f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k139,"{f1, f2, f3, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,True,{delta},False,True,True,True
+k139,"{f1, f2, f3, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k139,"{f1, f2, f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k140,"{f1, f2, f3, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k140,"{f1, f2, f3, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k140,"{f1, f2, f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k141,"{f1, f2, f3, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k141,"{f1, f2, f3, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k141,"{f1, f2, f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k142,"{f1, f2, f3, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k142,"{f1, f2, f3, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k142,"{f1, f2, f3, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k143,"{f1, f2, f4, f5}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k143,"{f1, f2, f4, f5}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k143,"{f1, f2, f4, f5}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k144,"{f1, f2, f4, f5}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k144,"{f1, f2, f4, f5}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k144,"{f1, f2, f4, f5}",pi,{q},{f5} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k145,"{f1, f2, f4, f5}",delta,{r_prime},{f1} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k145,"{f1, f2, f4, f5}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k145,"{f1, f2, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k146,"{f1, f2, f4, f5}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k146,"{f1, f2, f4, f5}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k146,"{f1, f2, f4, f5}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k147,"{f1, f2, f4, f5}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k147,"{f1, f2, f4, f5}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k147,"{f1, f2, f4, f5}",pi,{q},{f5} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k148,"{f1, f2, f4, f5}",delta,{r_prime},{f2} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k148,"{f1, f2, f4, f5}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k148,"{f1, f2, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k149,"{f1, f2, f4, f5}",pi,{q},"{f1, f2} -> p",p/p_prime,False,no valid flip,True,False,False,False
+k149,"{f1, f2, f4, f5}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k149,"{f1, f2, f4, f5}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k150,"{f1, f2, f4, f5}",pi,{q},"{f1, f2} -> p",p/p_prime,False,no valid flip,True,False,False,False
+k150,"{f1, f2, f4, f5}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k150,"{f1, f2, f4, f5}",pi,{q},{f5} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k151,"{f1, f2, f4, f5}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,False,no valid flip,False,True,False,False
+k151,"{f1, f2, f4, f5}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k151,"{f1, f2, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k152,"{f1, f2, f4, f6}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k152,"{f1, f2, f4, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k152,"{f1, f2, f4, f6}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k153,"{f1, f2, f4, f6}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k153,"{f1, f2, f4, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k153,"{f1, f2, f4, f6}",pi,{q},{f6} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k154,"{f1, f2, f4, f6}",delta,{r_prime},{f1} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k154,"{f1, f2, f4, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k154,"{f1, f2, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k155,"{f1, f2, f4, f6}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k155,"{f1, f2, f4, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k155,"{f1, f2, f4, f6}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k156,"{f1, f2, f4, f6}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k156,"{f1, f2, f4, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k156,"{f1, f2, f4, f6}",pi,{q},{f6} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k157,"{f1, f2, f4, f6}",delta,{r_prime},{f2} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k157,"{f1, f2, f4, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k157,"{f1, f2, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k158,"{f1, f2, f4, f6}",pi,{q},"{f1, f2} -> p",p/p_prime,False,no valid flip,True,False,False,False
+k158,"{f1, f2, f4, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k158,"{f1, f2, f4, f6}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k159,"{f1, f2, f4, f6}",pi,{q},"{f1, f2} -> p",p/p_prime,False,no valid flip,True,False,False,False
+k159,"{f1, f2, f4, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k159,"{f1, f2, f4, f6}",pi,{q},{f6} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k160,"{f1, f2, f4, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,False,no valid flip,False,True,False,False
+k160,"{f1, f2, f4, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k160,"{f1, f2, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k161,"{f1, f2, f5, f6}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k161,"{f1, f2, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k161,"{f1, f2, f5, f6}",pi,{q},{f5} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k162,"{f1, f2, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k162,"{f1, f2, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k162,"{f1, f2, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k163,"{f1, f2, f5, f6}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k163,"{f1, f2, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k163,"{f1, f2, f5, f6}",pi,{q},{f6} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k164,"{f1, f2, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k164,"{f1, f2, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k164,"{f1, f2, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k165,"{f1, f2, f5, f6}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k165,"{f1, f2, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k165,"{f1, f2, f5, f6}",pi,{q},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,False,True,False,False
+k166,"{f1, f2, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k166,"{f1, f2, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k166,"{f1, f2, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k167,"{f1, f2, f5, f6}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k167,"{f1, f2, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k167,"{f1, f2, f5, f6}",pi,{q},{f5} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k168,"{f1, f2, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k168,"{f1, f2, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k168,"{f1, f2, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k169,"{f1, f2, f5, f6}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k169,"{f1, f2, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k169,"{f1, f2, f5, f6}",pi,{q},{f6} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k170,"{f1, f2, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k170,"{f1, f2, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k170,"{f1, f2, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k171,"{f1, f2, f5, f6}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k171,"{f1, f2, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k171,"{f1, f2, f5, f6}",pi,{q},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,False,True,False,False
+k172,"{f1, f2, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k172,"{f1, f2, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k172,"{f1, f2, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k173,"{f1, f2, f5, f6}",pi,{q},"{f1, f2} -> p",p/p_prime,False,no valid flip,True,False,False,False
+k173,"{f1, f2, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k173,"{f1, f2, f5, f6}",pi,{q},{f5} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k174,"{f1, f2, f5, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,False,no valid flip,False,True,False,False
+k174,"{f1, f2, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k174,"{f1, f2, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k175,"{f1, f2, f5, f6}",pi,{q},"{f1, f2} -> p",p/p_prime,False,no valid flip,True,False,False,False
+k175,"{f1, f2, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k175,"{f1, f2, f5, f6}",pi,{q},{f6} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k176,"{f1, f2, f5, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,False,no valid flip,False,True,False,False
+k176,"{f1, f2, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k176,"{f1, f2, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k177,"{f1, f2, f5, f6}",pi,{q},"{f1, f2} -> p",p/p_prime,False,no valid flip,True,False,False,False
+k177,"{f1, f2, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k177,"{f1, f2, f5, f6}",pi,{q},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,False,True,False,False
+k178,"{f1, f2, f5, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,False,no valid flip,False,True,False,False
+k178,"{f1, f2, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k178,"{f1, f2, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k179,"{f1, f3, f4, f5}",pi,{q},{f1} -> p,p/p_prime,True,{},True,False,False,False
+k179,"{f1, f3, f4, f5}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k179,"{f1, f3, f4, f5}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k180,"{f1, f3, f4, f5}",pi,{q},{f1} -> p,p/p_prime,True,{delta},True,False,False,False
+k180,"{f1, f3, f4, f5}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k180,"{f1, f3, f4, f5}",pi,{q},{f5} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k181,"{f1, f3, f4, f5}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k181,"{f1, f3, f4, f5}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k181,"{f1, f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k182,"{f1, f3, f4, f5}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k182,"{f1, f3, f4, f5}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k182,"{f1, f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k183,"{f1, f3, f4, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k183,"{f1, f3, f4, f5}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k183,"{f1, f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k184,"{f1, f3, f4, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k184,"{f1, f3, f4, f5}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k184,"{f1, f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k185,"{f1, f3, f4, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k185,"{f1, f3, f4, f5}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k185,"{f1, f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k186,"{f1, f3, f4, f6}",pi,{q},{f1} -> p,p/p_prime,True,{},True,False,False,False
+k186,"{f1, f3, f4, f6}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k186,"{f1, f3, f4, f6}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k187,"{f1, f3, f4, f6}",pi,{q},{f1} -> p,p/p_prime,True,{delta},True,False,False,False
+k187,"{f1, f3, f4, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k187,"{f1, f3, f4, f6}",pi,{q},{f6} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k188,"{f1, f3, f4, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k188,"{f1, f3, f4, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k188,"{f1, f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k189,"{f1, f3, f4, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k189,"{f1, f3, f4, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k189,"{f1, f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k190,"{f1, f3, f4, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k190,"{f1, f3, f4, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k190,"{f1, f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k191,"{f1, f3, f4, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k191,"{f1, f3, f4, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k191,"{f1, f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k192,"{f1, f3, f4, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k192,"{f1, f3, f4, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k192,"{f1, f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k193,"{f1, f3, f5, f6}",pi,{q},{f1} -> p,p/p_prime,True,{delta},True,False,False,False
+k193,"{f1, f3, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k193,"{f1, f3, f5, f6}",pi,{q},{f5} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k194,"{f1, f3, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k194,"{f1, f3, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k194,"{f1, f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k195,"{f1, f3, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k195,"{f1, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k195,"{f1, f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k196,"{f1, f3, f5, f6}",pi,{q},{f1} -> p,p/p_prime,True,{delta},True,False,False,False
+k196,"{f1, f3, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k196,"{f1, f3, f5, f6}",pi,{q},{f6} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k197,"{f1, f3, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k197,"{f1, f3, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k197,"{f1, f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k198,"{f1, f3, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k198,"{f1, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k198,"{f1, f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k199,"{f1, f3, f5, f6}",pi,{q},{f1} -> p,p/p_prime,True,{delta},True,False,False,False
+k199,"{f1, f3, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k199,"{f1, f3, f5, f6}",pi,{q},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,False,True,False,False
+k200,"{f1, f3, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k200,"{f1, f3, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k200,"{f1, f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k201,"{f1, f3, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k201,"{f1, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k201,"{f1, f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k202,"{f1, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k202,"{f1, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k202,"{f1, f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k203,"{f1, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k203,"{f1, f3, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k203,"{f1, f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k204,"{f1, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k204,"{f1, f3, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k204,"{f1, f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k205,"{f1, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k205,"{f1, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k205,"{f1, f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k206,"{f1, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k206,"{f1, f3, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k206,"{f1, f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k207,"{f1, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k207,"{f1, f3, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k207,"{f1, f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k208,"{f1, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k208,"{f1, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k208,"{f1, f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k209,"{f1, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k209,"{f1, f3, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k209,"{f1, f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k210,"{f1, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k210,"{f1, f3, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k210,"{f1, f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k211,"{f1, f4, f5, f6}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k211,"{f1, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k211,"{f1, f4, f5, f6}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k212,"{f1, f4, f5, f6}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k212,"{f1, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k212,"{f1, f4, f5, f6}",pi,{q},{f5} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k213,"{f1, f4, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k213,"{f1, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k213,"{f1, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k214,"{f1, f4, f5, f6}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k214,"{f1, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k214,"{f1, f4, f5, f6}",pi,{q},{f6} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k215,"{f1, f4, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k215,"{f1, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k215,"{f1, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k216,"{f1, f4, f5, f6}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k216,"{f1, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k216,"{f1, f4, f5, f6}",pi,{q},"{f5, f6} -> r_prime",r/r_prime,True,{pi},False,True,True,True
+k217,"{f1, f4, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k217,"{f1, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k217,"{f1, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{pi},True,False,False,False
+k218,"{f2, f3, f4, f5}",pi,{q},{f2} -> p,p/p_prime,True,{},True,False,False,False
+k218,"{f2, f3, f4, f5}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k218,"{f2, f3, f4, f5}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k219,"{f2, f3, f4, f5}",pi,{q},{f2} -> p,p/p_prime,True,{delta},True,False,False,False
+k219,"{f2, f3, f4, f5}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k219,"{f2, f3, f4, f5}",pi,{q},{f5} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k220,"{f2, f3, f4, f5}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k220,"{f2, f3, f4, f5}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k220,"{f2, f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k221,"{f2, f3, f4, f5}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k221,"{f2, f3, f4, f5}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k221,"{f2, f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k222,"{f2, f3, f4, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k222,"{f2, f3, f4, f5}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k222,"{f2, f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k223,"{f2, f3, f4, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k223,"{f2, f3, f4, f5}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k223,"{f2, f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k224,"{f2, f3, f4, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k224,"{f2, f3, f4, f5}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k224,"{f2, f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k225,"{f2, f3, f4, f6}",pi,{q},{f2} -> p,p/p_prime,True,{},True,False,False,False
+k225,"{f2, f3, f4, f6}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k225,"{f2, f3, f4, f6}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k226,"{f2, f3, f4, f6}",pi,{q},{f2} -> p,p/p_prime,True,{delta},True,False,False,False
+k226,"{f2, f3, f4, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k226,"{f2, f3, f4, f6}",pi,{q},{f6} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k227,"{f2, f3, f4, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k227,"{f2, f3, f4, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k227,"{f2, f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k228,"{f2, f3, f4, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k228,"{f2, f3, f4, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k228,"{f2, f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k229,"{f2, f3, f4, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k229,"{f2, f3, f4, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k229,"{f2, f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k230,"{f2, f3, f4, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k230,"{f2, f3, f4, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k230,"{f2, f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k231,"{f2, f3, f4, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k231,"{f2, f3, f4, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k231,"{f2, f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k232,"{f2, f3, f5, f6}",pi,{q},{f2} -> p,p/p_prime,True,{delta},True,False,False,False
+k232,"{f2, f3, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k232,"{f2, f3, f5, f6}",pi,{q},{f5} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k233,"{f2, f3, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k233,"{f2, f3, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k233,"{f2, f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k234,"{f2, f3, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k234,"{f2, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k234,"{f2, f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k235,"{f2, f3, f5, f6}",pi,{q},{f2} -> p,p/p_prime,True,{delta},True,False,False,False
+k235,"{f2, f3, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k235,"{f2, f3, f5, f6}",pi,{q},{f6} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k236,"{f2, f3, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k236,"{f2, f3, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k236,"{f2, f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k237,"{f2, f3, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k237,"{f2, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k237,"{f2, f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k238,"{f2, f3, f5, f6}",pi,{q},{f2} -> p,p/p_prime,True,{delta},True,False,False,False
+k238,"{f2, f3, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k238,"{f2, f3, f5, f6}",pi,{q},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,False,True,False,False
+k239,"{f2, f3, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k239,"{f2, f3, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k239,"{f2, f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k240,"{f2, f3, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k240,"{f2, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k240,"{f2, f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k241,"{f2, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k241,"{f2, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k241,"{f2, f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k242,"{f2, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k242,"{f2, f3, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k242,"{f2, f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k243,"{f2, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k243,"{f2, f3, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k243,"{f2, f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k244,"{f2, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k244,"{f2, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k244,"{f2, f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k245,"{f2, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k245,"{f2, f3, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k245,"{f2, f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k246,"{f2, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k246,"{f2, f3, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k246,"{f2, f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k247,"{f2, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k247,"{f2, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k247,"{f2, f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k248,"{f2, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k248,"{f2, f3, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k248,"{f2, f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k249,"{f2, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k249,"{f2, f3, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k249,"{f2, f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k250,"{f2, f4, f5, f6}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k250,"{f2, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k250,"{f2, f4, f5, f6}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k251,"{f2, f4, f5, f6}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k251,"{f2, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k251,"{f2, f4, f5, f6}",pi,{q},{f5} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k252,"{f2, f4, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k252,"{f2, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k252,"{f2, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k253,"{f2, f4, f5, f6}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k253,"{f2, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k253,"{f2, f4, f5, f6}",pi,{q},{f6} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k254,"{f2, f4, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k254,"{f2, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k254,"{f2, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k255,"{f2, f4, f5, f6}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k255,"{f2, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k255,"{f2, f4, f5, f6}",pi,{q},"{f5, f6} -> r_prime",r/r_prime,True,{pi},False,True,True,True
+k256,"{f2, f4, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k256,"{f2, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k256,"{f2, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{pi},True,False,False,False
+k257,"{f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k257,"{f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k257,"{f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k258,"{f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k258,"{f3, f4, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k258,"{f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k259,"{f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k259,"{f3, f4, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k259,"{f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k260,"{f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k260,"{f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k260,"{f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k261,"{f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k261,"{f3, f4, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k261,"{f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k262,"{f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k262,"{f3, f4, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k262,"{f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k263,"{f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k263,"{f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k263,"{f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{},True,False,False,False
+k264,"{f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k264,"{f3, f4, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k264,"{f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{},True,False,False,False
+k265,"{f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,False,no valid flip,False,False,False,False
+k265,"{f3, f4, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k265,"{f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{},True,False,False,False
+k266,"{f1, f2, f3, f4, f5}",pi,{q},{f1} -> p,p/p_prime,True,{},True,False,False,False
+k266,"{f1, f2, f3, f4, f5}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k266,"{f1, f2, f3, f4, f5}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k267,"{f1, f2, f3, f4, f5}",pi,{q},{f1} -> p,p/p_prime,True,{delta},True,False,False,False
+k267,"{f1, f2, f3, f4, f5}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k267,"{f1, f2, f3, f4, f5}",pi,{q},{f5} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k268,"{f1, f2, f3, f4, f5}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k268,"{f1, f2, f3, f4, f5}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k268,"{f1, f2, f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k269,"{f1, f2, f3, f4, f5}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k269,"{f1, f2, f3, f4, f5}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k269,"{f1, f2, f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k270,"{f1, f2, f3, f4, f5}",pi,{q},{f2} -> p,p/p_prime,True,{},True,False,False,False
+k270,"{f1, f2, f3, f4, f5}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k270,"{f1, f2, f3, f4, f5}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k271,"{f1, f2, f3, f4, f5}",pi,{q},{f2} -> p,p/p_prime,True,{delta},True,False,False,False
+k271,"{f1, f2, f3, f4, f5}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k271,"{f1, f2, f3, f4, f5}",pi,{q},{f5} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k272,"{f1, f2, f3, f4, f5}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k272,"{f1, f2, f3, f4, f5}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k272,"{f1, f2, f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k273,"{f1, f2, f3, f4, f5}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k273,"{f1, f2, f3, f4, f5}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k273,"{f1, f2, f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k274,"{f1, f2, f3, f4, f5}",pi,{q},"{f1, f2} -> p",p/p_prime,True,{},True,False,False,False
+k274,"{f1, f2, f3, f4, f5}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k274,"{f1, f2, f3, f4, f5}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k275,"{f1, f2, f3, f4, f5}",pi,{q},"{f1, f2} -> p",p/p_prime,True,{delta},True,False,False,False
+k275,"{f1, f2, f3, f4, f5}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k275,"{f1, f2, f3, f4, f5}",pi,{q},{f5} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k276,"{f1, f2, f3, f4, f5}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,True,{delta},False,True,True,True
+k276,"{f1, f2, f3, f4, f5}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k276,"{f1, f2, f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k277,"{f1, f2, f3, f4, f5}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,True,{delta},False,True,True,True
+k277,"{f1, f2, f3, f4, f5}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k277,"{f1, f2, f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k278,"{f1, f2, f3, f4, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k278,"{f1, f2, f3, f4, f5}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k278,"{f1, f2, f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k279,"{f1, f2, f3, f4, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k279,"{f1, f2, f3, f4, f5}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k279,"{f1, f2, f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k280,"{f1, f2, f3, f4, f5}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k280,"{f1, f2, f3, f4, f5}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k280,"{f1, f2, f3, f4, f5}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k281,"{f1, f2, f3, f4, f6}",pi,{q},{f1} -> p,p/p_prime,True,{},True,False,False,False
+k281,"{f1, f2, f3, f4, f6}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k281,"{f1, f2, f3, f4, f6}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k282,"{f1, f2, f3, f4, f6}",pi,{q},{f1} -> p,p/p_prime,True,{delta},True,False,False,False
+k282,"{f1, f2, f3, f4, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k282,"{f1, f2, f3, f4, f6}",pi,{q},{f6} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k283,"{f1, f2, f3, f4, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k283,"{f1, f2, f3, f4, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k283,"{f1, f2, f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k284,"{f1, f2, f3, f4, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k284,"{f1, f2, f3, f4, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k284,"{f1, f2, f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k285,"{f1, f2, f3, f4, f6}",pi,{q},{f2} -> p,p/p_prime,True,{},True,False,False,False
+k285,"{f1, f2, f3, f4, f6}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k285,"{f1, f2, f3, f4, f6}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k286,"{f1, f2, f3, f4, f6}",pi,{q},{f2} -> p,p/p_prime,True,{delta},True,False,False,False
+k286,"{f1, f2, f3, f4, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k286,"{f1, f2, f3, f4, f6}",pi,{q},{f6} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k287,"{f1, f2, f3, f4, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k287,"{f1, f2, f3, f4, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k287,"{f1, f2, f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k288,"{f1, f2, f3, f4, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k288,"{f1, f2, f3, f4, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k288,"{f1, f2, f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k289,"{f1, f2, f3, f4, f6}",pi,{q},"{f1, f2} -> p",p/p_prime,True,{},True,False,False,False
+k289,"{f1, f2, f3, f4, f6}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k289,"{f1, f2, f3, f4, f6}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k290,"{f1, f2, f3, f4, f6}",pi,{q},"{f1, f2} -> p",p/p_prime,True,{delta},True,False,False,False
+k290,"{f1, f2, f3, f4, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k290,"{f1, f2, f3, f4, f6}",pi,{q},{f6} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k291,"{f1, f2, f3, f4, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,True,{delta},False,True,True,True
+k291,"{f1, f2, f3, f4, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k291,"{f1, f2, f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k292,"{f1, f2, f3, f4, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,True,{delta},False,True,True,True
+k292,"{f1, f2, f3, f4, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k292,"{f1, f2, f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k293,"{f1, f2, f3, f4, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k293,"{f1, f2, f3, f4, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k293,"{f1, f2, f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k294,"{f1, f2, f3, f4, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k294,"{f1, f2, f3, f4, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k294,"{f1, f2, f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k295,"{f1, f2, f3, f4, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k295,"{f1, f2, f3, f4, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k295,"{f1, f2, f3, f4, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k296,"{f1, f2, f3, f5, f6}",pi,{q},{f1} -> p,p/p_prime,True,{delta},True,False,False,False
+k296,"{f1, f2, f3, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k296,"{f1, f2, f3, f5, f6}",pi,{q},{f5} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k297,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k297,"{f1, f2, f3, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k297,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k298,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k298,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k298,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k299,"{f1, f2, f3, f5, f6}",pi,{q},{f1} -> p,p/p_prime,True,{delta},True,False,False,False
+k299,"{f1, f2, f3, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k299,"{f1, f2, f3, f5, f6}",pi,{q},{f6} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k300,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k300,"{f1, f2, f3, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k300,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k301,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k301,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k301,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k302,"{f1, f2, f3, f5, f6}",pi,{q},{f1} -> p,p/p_prime,True,{delta},True,False,False,False
+k302,"{f1, f2, f3, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k302,"{f1, f2, f3, f5, f6}",pi,{q},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,False,True,False,False
+k303,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k303,"{f1, f2, f3, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k303,"{f1, f2, f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k304,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k304,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k304,"{f1, f2, f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k305,"{f1, f2, f3, f5, f6}",pi,{q},{f2} -> p,p/p_prime,True,{delta},True,False,False,False
+k305,"{f1, f2, f3, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k305,"{f1, f2, f3, f5, f6}",pi,{q},{f5} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k306,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k306,"{f1, f2, f3, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k306,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k307,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k307,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k307,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k308,"{f1, f2, f3, f5, f6}",pi,{q},{f2} -> p,p/p_prime,True,{delta},True,False,False,False
+k308,"{f1, f2, f3, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k308,"{f1, f2, f3, f5, f6}",pi,{q},{f6} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k309,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k309,"{f1, f2, f3, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k309,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k310,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k310,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k310,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k311,"{f1, f2, f3, f5, f6}",pi,{q},{f2} -> p,p/p_prime,True,{delta},True,False,False,False
+k311,"{f1, f2, f3, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k311,"{f1, f2, f3, f5, f6}",pi,{q},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,False,True,False,False
+k312,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k312,"{f1, f2, f3, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k312,"{f1, f2, f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k313,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k313,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k313,"{f1, f2, f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k314,"{f1, f2, f3, f5, f6}",pi,{q},"{f1, f2} -> p",p/p_prime,True,{delta},True,False,False,False
+k314,"{f1, f2, f3, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k314,"{f1, f2, f3, f5, f6}",pi,{q},{f5} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k315,"{f1, f2, f3, f5, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,True,{delta},False,True,True,True
+k315,"{f1, f2, f3, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k315,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k316,"{f1, f2, f3, f5, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,True,{delta},False,True,True,True
+k316,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k316,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k317,"{f1, f2, f3, f5, f6}",pi,{q},"{f1, f2} -> p",p/p_prime,True,{delta},True,False,False,False
+k317,"{f1, f2, f3, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k317,"{f1, f2, f3, f5, f6}",pi,{q},{f6} -> r_prime,r/r_prime,False,no valid flip,False,True,False,False
+k318,"{f1, f2, f3, f5, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,True,{delta},False,True,True,True
+k318,"{f1, f2, f3, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k318,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k319,"{f1, f2, f3, f5, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,True,{delta},False,True,True,True
+k319,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k319,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k320,"{f1, f2, f3, f5, f6}",pi,{q},"{f1, f2} -> p",p/p_prime,True,{delta},True,False,False,False
+k320,"{f1, f2, f3, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k320,"{f1, f2, f3, f5, f6}",pi,{q},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,False,True,False,False
+k321,"{f1, f2, f3, f5, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,True,{delta},False,True,True,True
+k321,"{f1, f2, f3, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k321,"{f1, f2, f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k322,"{f1, f2, f3, f5, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,True,{delta},False,True,True,True
+k322,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k322,"{f1, f2, f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k323,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k323,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k323,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k324,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k324,"{f1, f2, f3, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k324,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k325,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k325,"{f1, f2, f3, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k325,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k326,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k326,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k326,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k327,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k327,"{f1, f2, f3, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k327,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k328,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k328,"{f1, f2, f3, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k328,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,False,no valid flip,True,False,False,False
+k329,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k329,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k329,"{f1, f2, f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k330,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k330,"{f1, f2, f3, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k330,"{f1, f2, f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k331,"{f1, f2, f3, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k331,"{f1, f2, f3, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k331,"{f1, f2, f3, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,False,no valid flip,True,False,False,False
+k332,"{f1, f2, f4, f5, f6}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k332,"{f1, f2, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k332,"{f1, f2, f4, f5, f6}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k333,"{f1, f2, f4, f5, f6}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k333,"{f1, f2, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k333,"{f1, f2, f4, f5, f6}",pi,{q},{f5} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k334,"{f1, f2, f4, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k334,"{f1, f2, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k334,"{f1, f2, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k335,"{f1, f2, f4, f5, f6}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k335,"{f1, f2, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k335,"{f1, f2, f4, f5, f6}",pi,{q},{f6} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k336,"{f1, f2, f4, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k336,"{f1, f2, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k336,"{f1, f2, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k337,"{f1, f2, f4, f5, f6}",pi,{q},{f1} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k337,"{f1, f2, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k337,"{f1, f2, f4, f5, f6}",pi,{q},"{f5, f6} -> r_prime",r/r_prime,True,{pi},False,True,True,True
+k338,"{f1, f2, f4, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k338,"{f1, f2, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k338,"{f1, f2, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{pi},True,False,False,False
+k339,"{f1, f2, f4, f5, f6}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k339,"{f1, f2, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k339,"{f1, f2, f4, f5, f6}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k340,"{f1, f2, f4, f5, f6}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k340,"{f1, f2, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k340,"{f1, f2, f4, f5, f6}",pi,{q},{f5} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k341,"{f1, f2, f4, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k341,"{f1, f2, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k341,"{f1, f2, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k342,"{f1, f2, f4, f5, f6}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k342,"{f1, f2, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k342,"{f1, f2, f4, f5, f6}",pi,{q},{f6} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k343,"{f1, f2, f4, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k343,"{f1, f2, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k343,"{f1, f2, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k344,"{f1, f2, f4, f5, f6}",pi,{q},{f2} -> p,p/p_prime,False,no valid flip,True,False,False,False
+k344,"{f1, f2, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k344,"{f1, f2, f4, f5, f6}",pi,{q},"{f5, f6} -> r_prime",r/r_prime,True,{pi},False,True,True,True
+k345,"{f1, f2, f4, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,False,no valid flip,False,True,False,False
+k345,"{f1, f2, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k345,"{f1, f2, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{pi},True,False,False,False
+k346,"{f1, f2, f4, f5, f6}",pi,{q},"{f1, f2} -> p",p/p_prime,False,no valid flip,True,False,False,False
+k346,"{f1, f2, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k346,"{f1, f2, f4, f5, f6}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k347,"{f1, f2, f4, f5, f6}",pi,{q},"{f1, f2} -> p",p/p_prime,False,no valid flip,True,False,False,False
+k347,"{f1, f2, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k347,"{f1, f2, f4, f5, f6}",pi,{q},{f5} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k348,"{f1, f2, f4, f5, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,False,no valid flip,False,True,False,False
+k348,"{f1, f2, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k348,"{f1, f2, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k349,"{f1, f2, f4, f5, f6}",pi,{q},"{f1, f2} -> p",p/p_prime,False,no valid flip,True,False,False,False
+k349,"{f1, f2, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k349,"{f1, f2, f4, f5, f6}",pi,{q},{f6} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k350,"{f1, f2, f4, f5, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,False,no valid flip,False,True,False,False
+k350,"{f1, f2, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k350,"{f1, f2, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k351,"{f1, f2, f4, f5, f6}",pi,{q},"{f1, f2} -> p",p/p_prime,False,no valid flip,True,False,False,False
+k351,"{f1, f2, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,False,no valid flip,True,False,False,False
+k351,"{f1, f2, f4, f5, f6}",pi,{q},"{f5, f6} -> r_prime",r/r_prime,True,{pi},False,True,True,True
+k352,"{f1, f2, f4, f5, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,False,no valid flip,False,True,False,False
+k352,"{f1, f2, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,False,no valid flip,False,True,False,False
+k352,"{f1, f2, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{pi},True,False,False,False
+k353,"{f1, f3, f4, f5, f6}",pi,{q},{f1} -> p,p/p_prime,True,{},True,False,False,False
+k353,"{f1, f3, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k353,"{f1, f3, f4, f5, f6}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k354,"{f1, f3, f4, f5, f6}",pi,{q},{f1} -> p,p/p_prime,True,{delta},True,False,False,False
+k354,"{f1, f3, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k354,"{f1, f3, f4, f5, f6}",pi,{q},{f5} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k355,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k355,"{f1, f3, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k355,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k356,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k356,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k356,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k357,"{f1, f3, f4, f5, f6}",pi,{q},{f1} -> p,p/p_prime,True,{delta},True,False,False,False
+k357,"{f1, f3, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k357,"{f1, f3, f4, f5, f6}",pi,{q},{f6} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k358,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k358,"{f1, f3, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k358,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k359,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k359,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k359,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k360,"{f1, f3, f4, f5, f6}",pi,{q},{f1} -> p,p/p_prime,True,{delta},True,False,False,False
+k360,"{f1, f3, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k360,"{f1, f3, f4, f5, f6}",pi,{q},"{f5, f6} -> r_prime",r/r_prime,True,{pi},False,True,True,True
+k361,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k361,"{f1, f3, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k361,"{f1, f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{pi},True,False,False,False
+k362,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k362,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k362,"{f1, f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{pi},True,False,False,False
+k363,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k363,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k363,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k364,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k364,"{f1, f3, f4, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k364,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k365,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k365,"{f1, f3, f4, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k365,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k366,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k366,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k366,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k367,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k367,"{f1, f3, f4, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k367,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k368,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k368,"{f1, f3, f4, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k368,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k369,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k369,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k369,"{f1, f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{},True,False,False,False
+k370,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k370,"{f1, f3, f4, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k370,"{f1, f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{},True,False,False,False
+k371,"{f1, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k371,"{f1, f3, f4, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k371,"{f1, f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{},True,False,False,False
+k372,"{f2, f3, f4, f5, f6}",pi,{q},{f2} -> p,p/p_prime,True,{},True,False,False,False
+k372,"{f2, f3, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k372,"{f2, f3, f4, f5, f6}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k373,"{f2, f3, f4, f5, f6}",pi,{q},{f2} -> p,p/p_prime,True,{delta},True,False,False,False
+k373,"{f2, f3, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k373,"{f2, f3, f4, f5, f6}",pi,{q},{f5} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k374,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k374,"{f2, f3, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k374,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k375,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k375,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k375,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k376,"{f2, f3, f4, f5, f6}",pi,{q},{f2} -> p,p/p_prime,True,{delta},True,False,False,False
+k376,"{f2, f3, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k376,"{f2, f3, f4, f5, f6}",pi,{q},{f6} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k377,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k377,"{f2, f3, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k377,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k378,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k378,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k378,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k379,"{f2, f3, f4, f5, f6}",pi,{q},{f2} -> p,p/p_prime,True,{delta},True,False,False,False
+k379,"{f2, f3, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k379,"{f2, f3, f4, f5, f6}",pi,{q},"{f5, f6} -> r_prime",r/r_prime,True,{pi},False,True,True,True
+k380,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k380,"{f2, f3, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k380,"{f2, f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{pi},True,False,False,False
+k381,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k381,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k381,"{f2, f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{pi},True,False,False,False
+k382,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k382,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k382,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k383,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k383,"{f2, f3, f4, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k383,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k384,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k384,"{f2, f3, f4, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k384,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k385,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k385,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k385,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k386,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k386,"{f2, f3, f4, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k386,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k387,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k387,"{f2, f3, f4, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k387,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k388,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k388,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k388,"{f2, f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{},True,False,False,False
+k389,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k389,"{f2, f3, f4, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k389,"{f2, f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{},True,False,False,False
+k390,"{f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k390,"{f2, f3, f4, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k390,"{f2, f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{},True,False,False,False
+k391,"{f1, f2, f3, f4, f5, f6}",pi,{q},{f1} -> p,p/p_prime,True,{},True,False,False,False
+k391,"{f1, f2, f3, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k391,"{f1, f2, f3, f4, f5, f6}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k392,"{f1, f2, f3, f4, f5, f6}",pi,{q},{f1} -> p,p/p_prime,True,{delta},True,False,False,False
+k392,"{f1, f2, f3, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k392,"{f1, f2, f3, f4, f5, f6}",pi,{q},{f5} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k393,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k393,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k393,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k394,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k394,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k394,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k395,"{f1, f2, f3, f4, f5, f6}",pi,{q},{f1} -> p,p/p_prime,True,{delta},True,False,False,False
+k395,"{f1, f2, f3, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k395,"{f1, f2, f3, f4, f5, f6}",pi,{q},{f6} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k396,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k396,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k396,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k397,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k397,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k397,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k398,"{f1, f2, f3, f4, f5, f6}",pi,{q},{f1} -> p,p/p_prime,True,{delta},True,False,False,False
+k398,"{f1, f2, f3, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k398,"{f1, f2, f3, f4, f5, f6}",pi,{q},"{f5, f6} -> r_prime",r/r_prime,True,{pi},False,True,True,True
+k399,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k399,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k399,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{pi},True,False,False,False
+k400,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f1} -> p,p/p_prime,True,{delta},False,True,True,True
+k400,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k400,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{pi},True,False,False,False
+k401,"{f1, f2, f3, f4, f5, f6}",pi,{q},{f2} -> p,p/p_prime,True,{},True,False,False,False
+k401,"{f1, f2, f3, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k401,"{f1, f2, f3, f4, f5, f6}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k402,"{f1, f2, f3, f4, f5, f6}",pi,{q},{f2} -> p,p/p_prime,True,{delta},True,False,False,False
+k402,"{f1, f2, f3, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k402,"{f1, f2, f3, f4, f5, f6}",pi,{q},{f5} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k403,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k403,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k403,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k404,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k404,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k404,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k405,"{f1, f2, f3, f4, f5, f6}",pi,{q},{f2} -> p,p/p_prime,True,{delta},True,False,False,False
+k405,"{f1, f2, f3, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k405,"{f1, f2, f3, f4, f5, f6}",pi,{q},{f6} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k406,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k406,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k406,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k407,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k407,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k407,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k408,"{f1, f2, f3, f4, f5, f6}",pi,{q},{f2} -> p,p/p_prime,True,{delta},True,False,False,False
+k408,"{f1, f2, f3, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k408,"{f1, f2, f3, f4, f5, f6}",pi,{q},"{f5, f6} -> r_prime",r/r_prime,True,{pi},False,True,True,True
+k409,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k409,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k409,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{pi},True,False,False,False
+k410,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f2} -> p,p/p_prime,True,{delta},False,True,True,True
+k410,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k410,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{pi},True,False,False,False
+k411,"{f1, f2, f3, f4, f5, f6}",pi,{q},"{f1, f2} -> p",p/p_prime,True,{},True,False,False,False
+k411,"{f1, f2, f3, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{},True,False,False,False
+k411,"{f1, f2, f3, f4, f5, f6}",pi,{q},{f4} -> r,r/r_prime,True,"{delta, pi}",False,False,True,False
+k412,"{f1, f2, f3, f4, f5, f6}",pi,{q},"{f1, f2} -> p",p/p_prime,True,{delta},True,False,False,False
+k412,"{f1, f2, f3, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k412,"{f1, f2, f3, f4, f5, f6}",pi,{q},{f5} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k413,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,True,{delta},False,True,True,True
+k413,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k413,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k414,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,True,{delta},False,True,True,True
+k414,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k414,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k415,"{f1, f2, f3, f4, f5, f6}",pi,{q},"{f1, f2} -> p",p/p_prime,True,{delta},True,False,False,False
+k415,"{f1, f2, f3, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k415,"{f1, f2, f3, f4, f5, f6}",pi,{q},{f6} -> r_prime,r/r_prime,True,{pi},False,True,True,True
+k416,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,True,{delta},False,True,True,True
+k416,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k416,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k417,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,True,{delta},False,True,True,True
+k417,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k417,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{pi},True,False,False,False
+k418,"{f1, f2, f3, f4, f5, f6}",pi,{q},"{f1, f2} -> p",p/p_prime,True,{delta},True,False,False,False
+k418,"{f1, f2, f3, f4, f5, f6}",pi,{q},{p} -> q,q/q_prime,True,{delta},True,False,False,False
+k418,"{f1, f2, f3, f4, f5, f6}",pi,{q},"{f5, f6} -> r_prime",r/r_prime,True,{pi},False,True,True,True
+k419,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,True,{delta},False,True,True,True
+k419,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{p} -> q,q/q_prime,True,{delta},False,True,True,True
+k419,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{pi},True,False,False,False
+k420,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},"{f1, f2} -> p",p/p_prime,True,{delta},False,True,True,True
+k420,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,True,"{delta, pi}",False,False,True,False
+k420,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{pi},True,False,False,False
+k421,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k421,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k421,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k422,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k422,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k422,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k423,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k423,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k423,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f5} -> r_prime,r/r_prime,True,{},True,False,False,False
+k424,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k424,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k424,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k425,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k425,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k425,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k426,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k426,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k426,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f6} -> r_prime,r/r_prime,True,{},True,False,False,False
+k427,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k427,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k427,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{},True,False,False,False
+k428,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k428,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{p_prime} -> q_prime,q/q_prime,False,no valid flip,False,False,False,False
+k428,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{},True,False,False,False
+k429,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},{f3} -> p_prime,p/p_prime,True,"{delta, pi}",False,False,True,False
+k429,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},"{f3, p_prime} -> q_prime",q/q_prime,False,no valid flip,False,False,False,False
+k429,"{f1, f2, f3, f4, f5, f6}",delta,{r_prime},"{f5, f6} -> r_prime",r/r_prime,True,{},True,False,False,False

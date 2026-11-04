@@ -1,0 +1,20 @@
+{
+  "base_subsets": 64,
+  "cases": 430,
+  "opinions": 520,
+  "opinions_without_top_level_outcome": 90,
+  "situations_with_a_case": 60,
+  "situations_without_a_case": [
+    [],
+    [
+      "f3"
+    ],
+    [
+      "f4"
+    ],
+    [
+      "f3",
+      "f4"
+    ]
+  ]
+}

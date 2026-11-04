@@ -1,0 +1,220 @@
+{
+  "note": "Uses the paper's d2 example.",
+  "sample_ids": {
+    "c1": "k180",
+    "c6": "k061",
+    "c7": "k010"
+  },
+  "flip_test": [
+    {
+      "case": "c1",
+      "decision": "d1",
+      "rule": "{f1} -> p",
+      "contested": true,
+      "flip_outcomes": [
+        "delta"
+      ],
+      "nonessential_exists": false,
+      "nonessential_all": false
+    },
+    {
+      "case": "c1",
+      "decision": "d2",
+      "rule": "{f5} -> r_prime",
+      "contested": true,
+      "flip_outcomes": [
+        "pi"
+      ],
+      "nonessential_exists": true,
+      "nonessential_all": true
+    },
+    {
+      "case": "c1",
+      "decision": "d3",
+      "rule": "{p} -> q",
+      "contested": true,
+      "flip_outcomes": [
+        "delta"
+      ],
+      "nonessential_exists": false,
+      "nonessential_all": false
+    },
+    {
+      "case": "c6",
+      "decision": "d18",
+      "rule": "{f1} -> p",
+      "contested": false,
+      "flip_outcomes": null,
+      "nonessential_exists": false,
+      "nonessential_all": false
+    },
+    {
+      "case": "c6",
+      "decision": "d19",
+      "rule": "{f4} -> r",
+      "contested": true,
+      "flip_outcomes": [
+        "delta",
+        "pi"
+      ],
+      "nonessential_exists": true,
+      "nonessential_all": false
+    },
+    {
+      "case": "c6",
+      "decision": "d20",
+      "rule": "{p} -> q",
+      "contested": false,
+      "flip_outcomes": null,
+      "nonessential_exists": false,
+      "nonessential_all": false
+    }
+  ],
+  "c6_against_c1": {
+    "gamma": [
+      "c1"
+    ],
+    "candidate": "c6",
+    "P0_permitted": false,
+    "P0_witness": [
+      "on r/r_prime, c1 decision d2 ({f5} -> r_prime) puts {f4} below {f5}, but c6 decision d19 ({f4} -> r) puts {f5} below {f4}"
+    ],
+    "P2_exists_permitted": true,
+    "P2_all_permitted": true,
+    "P3_permitted": true,
+    "P3_witness": []
+  },
+  "c1_against_c6": {
+    "gamma": [
+      "c6"
+    ],
+    "candidate": "c1",
+    "P0_permitted": false,
+    "P0_witness": [
+      "on r/r_prime, c6 decision d19 ({f4} -> r) puts {f5} below {f4}, but c1 decision d2 ({f5} -> r_prime) puts {f4} below {f5}"
+    ],
+    "P2_exists_permitted": true,
+    "P2_all_permitted": false,
+    "P3_permitted": true,
+    "P3_witness": []
+  },
+  "c7_against_c6": {
+    "gamma": [
+      "c6"
+    ],
+    "candidate": "c7",
+    "P0_permitted": true,
+    "P0_witness": [],
+    "P2_exists_permitted": true,
+    "P2_all_permitted": true,
+    "P3_permitted": false,
+    "P3_witness": [
+      "on pi/delta, Flatten(c6) decision d21' ({f1} -> pi) puts {f5} below {f1}, but Flatten(c7) decision d25' ({f5} -> delta) puts {f1} below {f5}"
+    ]
+  },
+  "p1_against_p2": {
+    "gamma": [
+      "c1"
+    ],
+    "candidate": "c6",
+    "contested": [
+      "d1",
+      "d2",
+      "d3"
+    ],
+    "p2_drops": {
+      "P2-exists": [
+        "d2"
+      ],
+      "P2-all": [
+        "d2"
+      ]
+    },
+    "matched_p1": [
+      {
+        "dropped": [
+          "d1"
+        ],
+        "permitted": false,
+        "witness": [
+          "on r/r_prime, c1 decision d2 ({f5} -> r_prime) puts {f4} below {f5}, but c6 decision d19 ({f4} -> r) puts {f5} below {f4}"
+        ]
+      },
+      {
+        "dropped": [
+          "d2"
+        ],
+        "permitted": true,
+        "witness": []
+      },
+      {
+        "dropped": [
+          "d3"
+        ],
+        "permitted": false,
+        "witness": [
+          "on r/r_prime, c1 decision d2 ({f5} -> r_prime) puts {f4} below {f5}, but c6 decision d19 ({f4} -> r) puts {f5} below {f4}"
+        ]
+      }
+    ]
+  },
+  "conflict_source_examples": [
+    {
+      "source": "final",
+      "gamma": "k009",
+      "gamma_facts": "{f1, f5}",
+      "gamma_outcome": "pi",
+      "candidate": "k010",
+      "candidate_facts": "{f1, f5}",
+      "candidate_outcome": "delta",
+      "witness": [
+        "on pi/delta, k009 decision d_pi ({q} -> pi) puts {r_prime} below {q}, but k010 decision d_delta ({r_prime} -> delta) puts {q} below {r_prime}"
+      ],
+      "P2_exists_permits": false,
+      "P2_all_permits": false
+    },
+    {
+      "source": "off path",
+      "gamma": "k050",
+      "gamma_facts": "{f1, f3, f5}",
+      "gamma_outcome": "delta",
+      "candidate": "k051",
+      "candidate_facts": "{f1, f3, f5}",
+      "candidate_outcome": "delta",
+      "witness": [
+        "on q/q_prime, k050 decision d_q ({p} -> q) puts {f3} below {p}, but k051 decision d_q_prime ({f3} -> q_prime) puts {p} below {f3}"
+      ],
+      "P2_exists_permits": true,
+      "P2_all_permits": true
+    },
+    {
+      "source": "off path + on path",
+      "gamma": "k179",
+      "gamma_facts": "{f1, f3, f4, f5}",
+      "gamma_outcome": "pi",
+      "candidate": "k182",
+      "candidate_facts": "{f1, f3, f4, f5}",
+      "candidate_outcome": "delta",
+      "witness": [
+        "on q/q_prime, k179 decision d_q ({p} -> q) puts {f3} below {p}, but k182 decision d_q_prime ({f3} -> q_prime) puts {p} below {f3}",
+        "on r/r_prime, k179 decision d_r ({f4} -> r) puts {f5} below {f4}, but k182 decision d_r_prime ({f5} -> r_prime) puts {f4} below {f5}"
+      ],
+      "P2_exists_permits": false,
+      "P2_all_permits": false
+    },
+    {
+      "source": "on path",
+      "gamma": "k007",
+      "gamma_facts": "{f1, f3}",
+      "gamma_outcome": "pi",
+      "candidate": "k051",
+      "candidate_facts": "{f1, f3, f5}",
+      "candidate_outcome": "delta",
+      "witness": [
+        "on q/q_prime, k007 decision d_q ({p} -> q) puts {f3} below {p}, but k051 decision d_q_prime ({f3} -> q_prime) puts {p} below {f3}"
+      ],
+      "P2_exists_permits": false,
+      "P2_all_permits": false
+    }
+  ]
+}

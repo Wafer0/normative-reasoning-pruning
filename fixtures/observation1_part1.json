@@ -1,0 +1,46 @@
+{
+  "source": "Canavotto & Horty 2023: c1 on PDF p.5, c2 on p.7. 'rule' is the paper's label.",
+  "cases": [
+    {
+      "id": "c1",
+      "facts": ["f1", "f3", "f4", "f5"],
+      "outcome": "pi",
+      "opinion": [
+        [
+          {"id": "d1", "rule": "r1", "premise": ["f1"], "conclusion": "p"},
+          {"id": "d2", "rule": "r2", "premise": ["f5"], "conclusion": "r_prime"}
+        ],
+        [
+          {"id": "d3", "rule": "r3", "premise": ["p"], "conclusion": "q"}
+        ],
+        [
+          {"id": "d4", "rule": "r4", "premise": ["q"], "conclusion": "pi"}
+        ]
+      ]
+    },
+    {
+      "id": "c2",
+      "facts": ["f2", "f6"],
+      "outcome": "delta",
+      "opinion": [
+        [
+          {"id": "d5", "rule": "r5", "premise": ["f2"], "conclusion": "p"},
+          {"id": "d6", "rule": "r6", "premise": ["f6"], "conclusion": "r_prime"}
+        ],
+        [
+          {"id": "d7", "rule": "r7", "premise": ["p"], "conclusion": "q"}
+        ],
+        [
+          {"id": "d8", "rule": "r8", "premise": ["r_prime"], "conclusion": "delta"}
+        ]
+      ]
+    }
+  ],
+  "expected": {
+    "flat_premises": {"c1": ["f1"], "c2": ["f6"]},
+    "consistency": [
+      {"cases": ["c1"], "hierarchical": true, "flattened": true},
+      {"cases": ["c1", "c2"], "hierarchical": false, "flattened": true}
+    ]
+  }
+}

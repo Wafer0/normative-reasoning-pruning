@@ -1,0 +1,13 @@
+{
+  "denominator": "intermediate decision occurrences over all cases",
+  "intermediate_decisions": 1260,
+  "contested": 660,
+  "uncontested": 600,
+  "no_valid_flip": 600,
+  "no_valid_flip_equals_uncontested": true,
+  "flip_reaches_no_outcome": 115,
+  "flagged_exists": 370,
+  "flagged_all": 200,
+  "exists_is_contested_and_off_path": true,
+  "all_is_contested_and_against_outcome": true
+}

@@ -1,0 +1,46 @@
+{
+  "source": "Canavotto & Horty 2023: c6 and c7, PDF p.9. 'rule' is the paper's label. 'note' marks an entry that differs from the printed text.",
+  "cases": [
+    {
+      "id": "c6",
+      "facts": ["f1", "f4", "f5"],
+      "outcome": "pi",
+      "opinion": [
+        [
+          {"id": "d18", "rule": "r18 = r1", "premise": ["f1"], "conclusion": "p"},
+          {"id": "d19", "rule": "r19", "premise": ["f4"], "conclusion": "r"}
+        ],
+        [
+          {"id": "d20", "rule": "r20 = r3", "premise": ["p"], "conclusion": "q"}
+        ],
+        [
+          {"id": "d21", "rule": "r21 = r4", "premise": ["q"], "conclusion": "pi"}
+        ]
+      ]
+    },
+    {
+      "id": "c7",
+      "facts": ["f1", "f5"],
+      "outcome": "delta",
+      "opinion": [
+        [
+          {"id": "d22", "rule": "r22 = r1", "premise": ["f1"], "conclusion": "p", "note": "Paper prints the rule label as r18; read as r22. Rule content unchanged. See docs/paper_mapping.md."},
+          {"id": "d23", "rule": "r23 = r2", "premise": ["f5"], "conclusion": "r_prime", "note": "Paper prints the decision outcome as r; read as r_prime, the conclusion of the printed rule. See docs/paper_mapping.md."}
+        ],
+        [
+          {"id": "d24", "rule": "r24 = r3", "premise": ["p"], "conclusion": "q"}
+        ],
+        [
+          {"id": "d25", "rule": "r25 = r8", "premise": ["r_prime"], "conclusion": "delta"}
+        ]
+      ]
+    }
+  ],
+  "expected": {
+    "flat_premises": {"c6": ["f1"], "c7": ["f5"]},
+    "consistency": [
+      {"cases": ["c6"], "hierarchical": true, "flattened": true},
+      {"cases": ["c6", "c7"], "hierarchical": true, "flattened": false}
+    ]
+  }
+}

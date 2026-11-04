@@ -1,0 +1,5 @@
+gamma_size,candidates_per_gamma,gammas_consistent_p0,gammas_evaluated,gammas_examined,gammas_excluded_flat_inconsistent,gammas_possible,pairs_consistent_p0,pairs_evaluated,pairs_excluded,sampling
+1,429,430,430,430,0,430,184470,184470,0,exhaustive
+2,428,63583,60257,92235,3326,92235,27213524,25789996,1423528,exhaustive
+3,427,5000,4451,12762,549,13158860,2135000,1900577,234423,seeded sample
+5,425,5000,3999,54633,1001,119681147586,2125000,1699575,425425,seeded sample

@@ -1,0 +1,32 @@
+{
+  "hierarchy": "fixtures/figure3.json",
+  "sample_seed": 0,
+  "exhaustive_gamma_sizes": [
+    1,
+    2
+  ],
+  "sampled_gamma_sizes": {
+    "3": 5000,
+    "5": 5000
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "pruning_fractions": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "timed_pairs_per_gamma_size": 2000
+}

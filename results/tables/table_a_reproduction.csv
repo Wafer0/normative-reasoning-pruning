@@ -1,0 +1,5 @@
+cases,expected_full,observed_full,expected_flat,observed_flat,result
+c1,consistent,consistent,consistent,consistent,PASS
+c1+c2,inconsistent,inconsistent,consistent,consistent,PASS
+c6,consistent,consistent,consistent,consistent,PASS
+c6+c7,consistent,consistent,inconsistent,inconsistent,PASS

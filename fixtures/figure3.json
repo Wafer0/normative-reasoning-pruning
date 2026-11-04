@@ -1,0 +1,22 @@
+{
+  "source": "Canavotto & Horty 2023, Figure 3, PDF p.4: 11 arrows. See docs/paper_mapping.md.",
+  "links": [
+    ["f1", "p"],
+    ["f2", "p"],
+    ["f3", "p_prime"],
+    ["f3", "q_prime"],
+    ["f4", "r"],
+    ["f5", "r_prime"],
+    ["f6", "r_prime"],
+    ["p", "q"],
+    ["p_prime", "q_prime"],
+    ["q", "pi"],
+    ["r_prime", "delta"]
+  ],
+  "contraries": [
+    ["p", "p_prime"],
+    ["q", "q_prime"],
+    ["r", "r_prime"],
+    ["pi", "delta"]
+  ]
+}

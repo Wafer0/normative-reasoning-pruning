@@ -1,0 +1,543 @@
+{
+  "source": "Canavotto & Horty, ICAIL 2023, Section 5, Observation 1",
+  "hierarchy": {
+    "links": [
+      [
+        "f1",
+        "p"
+      ],
+      [
+        "f2",
+        "p"
+      ],
+      [
+        "f3",
+        "p_prime"
+      ],
+      [
+        "f3",
+        "q_prime"
+      ],
+      [
+        "f4",
+        "r"
+      ],
+      [
+        "f5",
+        "r_prime"
+      ],
+      [
+        "f6",
+        "r_prime"
+      ],
+      [
+        "p",
+        "q"
+      ],
+      [
+        "p_prime",
+        "q_prime"
+      ],
+      [
+        "q",
+        "pi"
+      ],
+      [
+        "r_prime",
+        "delta"
+      ]
+    ],
+    "degrees": {
+      "p": 1,
+      "q": 2,
+      "r": 1,
+      "pi": 3
+    },
+    "flattened_links": [
+      [
+        "f1",
+        "pi"
+      ],
+      [
+        "f2",
+        "pi"
+      ],
+      [
+        "f3",
+        "delta"
+      ],
+      [
+        "f4",
+        "pi"
+      ],
+      [
+        "f5",
+        "delta"
+      ],
+      [
+        "f6",
+        "delta"
+      ]
+    ]
+  },
+  "cases": {
+    "c1": {
+      "facts": [
+        "f1",
+        "f3",
+        "f4",
+        "f5"
+      ],
+      "outcome": "pi",
+      "fact_situations": [
+        [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        [
+          "f1",
+          "f3",
+          "f4",
+          "f5",
+          "p",
+          "r_prime"
+        ],
+        [
+          "f1",
+          "f3",
+          "f4",
+          "f5",
+          "p",
+          "q",
+          "r_prime"
+        ],
+        [
+          "f1",
+          "f3",
+          "f4",
+          "f5",
+          "p",
+          "pi",
+          "q",
+          "r_prime"
+        ]
+      ],
+      "resolutions": [
+        [
+          {
+            "decision": "d1",
+            "rule": "{f1} -> p"
+          },
+          {
+            "decision": "d2",
+            "rule": "{f5} -> r_prime"
+          }
+        ],
+        [
+          {
+            "decision": "d3",
+            "rule": "{p} -> q"
+          }
+        ],
+        [
+          {
+            "decision": "d4",
+            "rule": "{q} -> pi"
+          }
+        ]
+      ],
+      "flat_premise": {
+        "expected": [
+          "f1"
+        ],
+        "observed": [
+          "f1"
+        ],
+        "pass": true
+      }
+    },
+    "c2": {
+      "facts": [
+        "f2",
+        "f6"
+      ],
+      "outcome": "delta",
+      "fact_situations": [
+        [
+          "f2",
+          "f6"
+        ],
+        [
+          "f2",
+          "f6",
+          "p",
+          "r_prime"
+        ],
+        [
+          "f2",
+          "f6",
+          "p",
+          "q",
+          "r_prime"
+        ],
+        [
+          "delta",
+          "f2",
+          "f6",
+          "p",
+          "q",
+          "r_prime"
+        ]
+      ],
+      "resolutions": [
+        [
+          {
+            "decision": "d5",
+            "rule": "{f2} -> p"
+          },
+          {
+            "decision": "d6",
+            "rule": "{f6} -> r_prime"
+          }
+        ],
+        [
+          {
+            "decision": "d7",
+            "rule": "{p} -> q"
+          }
+        ],
+        [
+          {
+            "decision": "d8",
+            "rule": "{r_prime} -> delta"
+          }
+        ]
+      ],
+      "flat_premise": {
+        "expected": [
+          "f6"
+        ],
+        "observed": [
+          "f6"
+        ],
+        "pass": true
+      }
+    },
+    "c6": {
+      "facts": [
+        "f1",
+        "f4",
+        "f5"
+      ],
+      "outcome": "pi",
+      "fact_situations": [
+        [
+          "f1",
+          "f4",
+          "f5"
+        ],
+        [
+          "f1",
+          "f4",
+          "f5",
+          "p",
+          "r"
+        ],
+        [
+          "f1",
+          "f4",
+          "f5",
+          "p",
+          "q",
+          "r"
+        ],
+        [
+          "f1",
+          "f4",
+          "f5",
+          "p",
+          "pi",
+          "q",
+          "r"
+        ]
+      ],
+      "resolutions": [
+        [
+          {
+            "decision": "d18",
+            "rule": "{f1} -> p"
+          },
+          {
+            "decision": "d19",
+            "rule": "{f4} -> r"
+          }
+        ],
+        [
+          {
+            "decision": "d20",
+            "rule": "{p} -> q"
+          }
+        ],
+        [
+          {
+            "decision": "d21",
+            "rule": "{q} -> pi"
+          }
+        ]
+      ],
+      "flat_premise": {
+        "expected": [
+          "f1"
+        ],
+        "observed": [
+          "f1"
+        ],
+        "pass": true
+      }
+    },
+    "c7": {
+      "facts": [
+        "f1",
+        "f5"
+      ],
+      "outcome": "delta",
+      "fact_situations": [
+        [
+          "f1",
+          "f5"
+        ],
+        [
+          "f1",
+          "f5",
+          "p",
+          "r_prime"
+        ],
+        [
+          "f1",
+          "f5",
+          "p",
+          "q",
+          "r_prime"
+        ],
+        [
+          "delta",
+          "f1",
+          "f5",
+          "p",
+          "q",
+          "r_prime"
+        ]
+      ],
+      "resolutions": [
+        [
+          {
+            "decision": "d22",
+            "rule": "{f1} -> p"
+          },
+          {
+            "decision": "d23",
+            "rule": "{f5} -> r_prime"
+          }
+        ],
+        [
+          {
+            "decision": "d24",
+            "rule": "{p} -> q"
+          }
+        ],
+        [
+          {
+            "decision": "d25",
+            "rule": "{r_prime} -> delta"
+          }
+        ]
+      ],
+      "flat_premise": {
+        "expected": [
+          "f5"
+        ],
+        "observed": [
+          "f5"
+        ],
+        "pass": true
+      }
+    }
+  },
+  "consistency": [
+    {
+      "cases": [
+        "c1"
+      ],
+      "setting": "hierarchical",
+      "expected": "consistent",
+      "observed": "consistent",
+      "pass": true,
+      "conflicts": []
+    },
+    {
+      "cases": [
+        "c1"
+      ],
+      "setting": "flattened",
+      "expected": "consistent",
+      "observed": "consistent",
+      "pass": true,
+      "conflicts": []
+    },
+    {
+      "cases": [
+        "c1",
+        "c2"
+      ],
+      "setting": "hierarchical",
+      "expected": "inconsistent",
+      "observed": "inconsistent",
+      "pass": true,
+      "conflicts": [
+        {
+          "concern": "pi/delta",
+          "reasons": {
+            "pi": [
+              "q"
+            ],
+            "delta": [
+              "r_prime"
+            ]
+          },
+          "priorities": [
+            {
+              "weaker": [
+                "r_prime"
+              ],
+              "stronger": [
+                "q"
+              ],
+              "case": "c1",
+              "decision": "d4"
+            },
+            {
+              "weaker": [
+                "q"
+              ],
+              "stronger": [
+                "r_prime"
+              ],
+              "case": "c2",
+              "decision": "d8"
+            }
+          ],
+          "text": "on pi/delta, c1 decision d4 ({q} -> pi) puts {r_prime} below {q}, but c2 decision d8 ({r_prime} -> delta) puts {q} below {r_prime}"
+        }
+      ]
+    },
+    {
+      "cases": [
+        "c1",
+        "c2"
+      ],
+      "setting": "flattened",
+      "expected": "consistent",
+      "observed": "consistent",
+      "pass": true,
+      "conflicts": []
+    },
+    {
+      "cases": [
+        "c6"
+      ],
+      "setting": "hierarchical",
+      "expected": "consistent",
+      "observed": "consistent",
+      "pass": true,
+      "conflicts": []
+    },
+    {
+      "cases": [
+        "c6"
+      ],
+      "setting": "flattened",
+      "expected": "consistent",
+      "observed": "consistent",
+      "pass": true,
+      "conflicts": []
+    },
+    {
+      "cases": [
+        "c6",
+        "c7"
+      ],
+      "setting": "hierarchical",
+      "expected": "consistent",
+      "observed": "consistent",
+      "pass": true,
+      "conflicts": []
+    },
+    {
+      "cases": [
+        "c6",
+        "c7"
+      ],
+      "setting": "flattened",
+      "expected": "inconsistent",
+      "observed": "inconsistent",
+      "pass": true,
+      "conflicts": [
+        {
+          "concern": "pi/delta",
+          "reasons": {
+            "pi": [
+              "f1"
+            ],
+            "delta": [
+              "f5"
+            ]
+          },
+          "priorities": [
+            {
+              "weaker": [
+                "f5"
+              ],
+              "stronger": [
+                "f1"
+              ],
+              "case": "Flatten(c6)",
+              "decision": "d21'"
+            },
+            {
+              "weaker": [
+                "f1"
+              ],
+              "stronger": [
+                "f5"
+              ],
+              "case": "Flatten(c7)",
+              "decision": "d25'"
+            }
+          ],
+          "text": "on pi/delta, Flatten(c6) decision d21' ({f1} -> pi) puts {f5} below {f1}, but Flatten(c7) decision d25' ({f5} -> delta) puts {f1} below {f5}"
+        }
+      ]
+    }
+  ],
+  "permission": [
+    {
+      "background": [
+        "c1"
+      ],
+      "candidate": "c2",
+      "hierarchical": false,
+      "flattened": true
+    },
+    {
+      "background": [
+        "c6"
+      ],
+      "candidate": "c7",
+      "hierarchical": true,
+      "flattened": false
+    }
+  ],
+  "all_pass": true
+}
